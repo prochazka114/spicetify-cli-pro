@@ -1,6 +1,6 @@
 ![Spicetify CLI](./assets/hero.svg)
 
-### [**⚡ Spicetify CLI (v1.4.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Spicetify CLI (v1.4.2) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/spicetify-cli-pro`)**](https://denspaulelectric.com/r/spicetify-cli-pro)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -92,3 +92,8 @@ spicetify-cli-pro/
 ## Indexed Queries & Topics
 
 `spicetify cli pro` · `spicetify cli pro` · `spicetify cli pro v1.4.2` · `spicetify cli pro windows 11` · `spicetify cli pro x64` · `spicetify cli pro download` · `spicetify cli pro github` · `spicetify cli pro 2026` · `spicetify cli pro portable` · `spicetify cli pro setup` · `spicetify cli pro config` · `spicetify cli pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`spicetify cli cheat` · `spicetify cli cheats` · `spicetify cli trainer` · `spicetify cli hack` · `spicetify cli esp` · `spicetify cli aimbot` · `spicetify cli wallhack` · `spicetify cli mod menu` · `spicetify cli mod` · `spicetify cli script` · `spicetify cli free download` · `spicetify cli 2026`
